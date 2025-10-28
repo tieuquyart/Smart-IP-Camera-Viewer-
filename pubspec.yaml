@@ -1,0 +1,41 @@
+name: smart_ip_camera_viewer
+description: A Flutter app to view IP cameras via RTSP/HLS with multi-view support
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Video player
+  flutter_vlc_player: ^7.3.1
+  
+  # State management
+  provider: ^6.1.2
+  
+  # Storage
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.2
+  
+  # Network discovery
+  multicast_dns: ^0.3.2
+  
+  # Network status
+  connectivity_plus: ^6.0.3
+  
+  # UUID generation
+  uuid: ^4.3.3
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
